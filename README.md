@@ -1,6 +1,9 @@
 # kaoru-bake
 
-The thirteen reference pictures of Kaoru that go to Nano Banana 3 with every request, in the order they are sent: nine labelled reference pages and four finished full-body views.
+Reference pictures of Kaoru: the inputs of two pieces of work.
+
+- `inputs/`: the thirteen pictures that go to Nano Banana 3 with every request, in the order they are sent: nine labelled reference pages and four finished full-body views.
+- `chest-no-tattoo/`: eight pictures of his bare torso without tattoos, one every 45 degrees, with the brief they were handed over with: build this torso in Blender, from code.
 
 A request puts one more picture in front of them, the thing to redraw (for the run cycle, the depth map of the frame), and sends all of them as JPG copies: fourteen PNG files of this size exceed the 70 MB limit of one request.
 
@@ -24,18 +27,35 @@ A request puts one more picture in front of them, the thing to redraw (for the r
 
 Thirteen files, 141.9 MB (141,913,620 bytes).
 
+## The chest without tattoos
+
+| File | View | Pixels | Size |
+|---|---|---|---|
+| `chest-no-tattoo/pictures/000.png` | Front | 2048 x 2048 | 1.5 MB |
+| `chest-no-tattoo/pictures/045.png` | Front left | 2048 x 2048 | 1.5 MB |
+| `chest-no-tattoo/pictures/090.png` | Left side | 2048 x 2048 | 0.9 MB |
+| `chest-no-tattoo/pictures/135.png` | Back left | 2048 x 2048 | 1.4 MB |
+| `chest-no-tattoo/pictures/180.png` | Back | 2048 x 2048 | 1.5 MB |
+| `chest-no-tattoo/pictures/225.png` | Back right | 2048 x 2048 | 1.4 MB |
+| `chest-no-tattoo/pictures/270.png` | Right side | 2048 x 2048 | 0.8 MB |
+| `chest-no-tattoo/pictures/315.png` | Front right | 2048 x 2048 | 1.5 MB |
+
+Eight files, 10.6 MB (10,578,823 bytes), on a see-through background. Left and right are his own. `chest-no-tattoo/BRIEF.md` is the brief as it was given: it names the pictures as `pictures/000.png` to `pictures/315.png`, which is how they lie beside it.
+
 ## Files
 
 | Path | What it holds |
 |---|---|
 | `inputs/` | The thirteen pictures, numbered in sending order. |
-| `SOURCES.tsv` | For every picture: its number, name, source path, pixel size, bytes and sha256. |
+| `chest-no-tattoo/pictures/` | The eight chest pictures, named by their angle in degrees. |
+| `chest-no-tattoo/BRIEF.md` | The brief that went with them. |
+| `SOURCES.tsv` | For every file: its number, name, source path, pixel size, bytes and sha256. |
 
-Pictures only: the repository holds no code, no build and no tests. It takes no contributions.
+Pictures and one brief: the repository holds no code, no build and no tests. It takes no contributions.
 
 ## Where each file comes from
 
-Each file is a byte-for-byte copy of its source in the sprite project (`kaoru_px/bakeoff/`). The sha256 in `SOURCES.tsv` is the same for the copy and its source. Six of the pictures carry the content credentials their image model embedded when it made them.
+Each file is a byte-for-byte copy of its source: the thirteen inputs from the sprite project (`kaoru_px/bakeoff/`), the chest pictures and their brief from the torso project (`torso/`). The sha256 in `SOURCES.tsv` is the same for the copy and its source. Six of the pictures carry the content credentials their image model embedded when it made them.
 
 ## Licence
 

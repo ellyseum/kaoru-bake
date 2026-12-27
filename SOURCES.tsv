@@ -12,3 +12,12 @@ number	file	name	source	pixels	bytes	sha256
 11	inputs/11_f_right.png	Finished right side	kaoru_px/bakeoff/full/f_right.png	3504x4672	13628803	6f3352951ab31287eb695243c1a608e9ebeff02e64291531fcc5a466776f9276
 12	inputs/12_f_back.png	Finished back view	kaoru_px/bakeoff/full/f_back.png	3504x4672	14174546	171fbb2dbf9e1f2317e2568c95b0db2c4bbe28dcb9d76e3501c114966daf5776
 13	inputs/13_f_left.png	Finished left side	kaoru_px/bakeoff/full/f_left.png	3504x4672	13309342	a6844992f516aee701b3f7c8a290a60cfed7dedb20a05f645d060bd6d34c43b5
+chest 000	chest-no-tattoo/pictures/000.png	Chest without tattoos: front	torso/astra/pictures/000.png	2048x2048	1513221	e71546547a2a14e61dd3b1e24e2bca52e9bc72f890237ace3b9a790fd877ac35
+chest 045	chest-no-tattoo/pictures/045.png	Chest without tattoos: front left	torso/astra/pictures/045.png	2048x2048	1508337	cbfadc329b537f8a16810f50ee52a9de7a676431dd446d38c702b9be1a3f069c
+chest 090	chest-no-tattoo/pictures/090.png	Chest without tattoos: left side	torso/astra/pictures/090.png	2048x2048	869678	002458da10e81a64d41a126aa84a45fa12c2ce3f1bd45a398dbf751bb9fe6ec6
+chest 135	chest-no-tattoo/pictures/135.png	Chest without tattoos: back left	torso/astra/pictures/135.png	2048x2048	1413118	78d603c2d0ae25f29677830793cac9b53139974ced801fd1374d3849fa566a2a
+chest 180	chest-no-tattoo/pictures/180.png	Chest without tattoos: back	torso/astra/pictures/180.png	2048x2048	1496529	f839f81fdfce3809cb8b2cb77c8f740e6dc0d5c4449dcd8a8893cfafc6568af0
+chest 225	chest-no-tattoo/pictures/225.png	Chest without tattoos: back right	torso/astra/pictures/225.png	2048x2048	1430298	1a127319b090b44eba59e44ede5a550dec50a85cdbd1567b08547cd6b80a8675
+chest 270	chest-no-tattoo/pictures/270.png	Chest without tattoos: right side	torso/astra/pictures/270.png	2048x2048	825053	15aec2d75c868c938270ade5cd5fd54036447d777976096420520c3471104719
+chest 315	chest-no-tattoo/pictures/315.png	Chest without tattoos: front right	torso/astra/pictures/315.png	2048x2048	1522589	5e9a8ed8eb8e5f96e03f1709374d09ddd4119a26ac6ee126a12d04d6ceab7ef1
+chest brief	chest-no-tattoo/BRIEF.md	The brief that went with the eight chest pictures	torso/BRIEF.md	-	3197	9d314dbb113e4ee7316f559b92d12d3795c5e87a6d951aa6b1e8150fb8482326
