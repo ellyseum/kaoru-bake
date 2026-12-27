@@ -1,0 +1,20 @@
+# agent and editor state
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.md
+.vscode/
+.idea/
+# secrets
+.env
+.env.*
+*.key
+*.pem
+# scratch and caches
+tmp/
+out/
+__pycache__/
+*.pyc
+Thumbs.db
+desktop.ini
+.DS_Store
